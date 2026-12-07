@@ -1,0 +1,20 @@
+{
+  "name": "amadeo-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "react": "*",
+    "react-dom": "*",
+    "lucide-react": "*",
+    "vite": "*",
+    "typescript": "*",
+    "@types/react": "*",
+    "@types/react-dom": "*"
+  }
+}
